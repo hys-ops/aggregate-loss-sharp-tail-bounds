@@ -3,9 +3,22 @@
 <style>
 :root{color-scheme:light;--ink:#17272b;--muted:#49616a;--accent:#14634e;--bg:#f5f8f5;--line:#cbd8d3}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:clamp(1.25rem,5vw,4rem)}header{border-bottom:1px solid var(--line);padding-bottom:1.5rem}h1{font:700 clamp(2.5rem,6vw,4rem)/1.02 Georgia,serif;letter-spacing:-.04em;max-width:20ch;margin:.5rem 0 1rem}h2{font:700 1.55rem/1.2 Georgia,serif;margin-top:0}.eyebrow{font-size:.78rem;letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-weight:700}.lead{color:var(--muted);max-width:68ch}section{margin:2rem 0}a{color:var(--accent);text-underline-offset:.18em}nav a{display:inline-block;border:1px solid var(--accent);border-radius:.3rem;padding:.55rem .75rem;margin:.3rem .5rem .15rem 0}.panel{background:white;border:1px solid var(--line);border-left:4px solid var(--accent);padding:1.2rem}.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.7rem;padding:0;list-style:none}.proof li{border:1px solid var(--line);border-radius:.35rem;background:#fff;padding:.8rem}.proof p{font-size:.92rem;margin:.4rem 0}figure{margin:0}svg{width:100%;height:auto;display:block}figcaption{color:var(--muted)}code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted);padding:1rem 0}
-</style></head><body><main><header>
+</style><style id="opening-equation-style">
+.paper-opening-equation{box-sizing:border-box;display:block;max-inline-size:48rem;margin:1.05rem 0 1.25rem;padding:.75rem clamp(.75rem,2vw,1.05rem);border:1px solid #d3cdbf;border-inline-start:3px solid #46584a;border-radius:0;background:#f7f5ef;color:#252722;text-align:start}
+.paper-opening-equation .opening-kicker{display:block;font:650 .8rem/1.35 system-ui,sans-serif;letter-spacing:.025em;margin:0 0 .38rem;color:#3d4e40}
+.paper-opening-equation .opening-formula{display:block;font:400 clamp(1.13rem,2.7vw,1.52rem)/1.42 'Cambria Math','STIX Two Math',Georgia,serif;overflow-wrap:anywhere;margin:0}
+.paper-opening-equation .opening-caption{font:400 .93rem/1.5 system-ui,sans-serif;margin:.44rem 0 0;max-inline-size:68ch;color:#45463e}
+.paper-opening-equation sub,.paper-opening-equation sup{line-height:0}
+</style>
+</head><body><main><header>
 <p class="eyebrow">Mathematical finance · Dependence uncertainty</p>
 <h1>Sharp tail bounds for aggregate losses when any <i>k</i> positive losses suffice</h1>
+<section class="paper-opening-equation" aria-label="The attained worst-case tail probability">
+<strong class="opening-kicker">The attained worst-case tail probability</strong>
+<div class="opening-formula">W(d) = min{1, H + max<sub>π</sub> [P(π) + J<sub>k</sub>(r(π))]}</div>
+<p class="opening-caption">Under the support condition below, H counts individual losses that reach d, P(π) allocates smaller successful groups, and J<sub>k</sub> packs the remaining masses into groups of k distinct names.</p>
+</section>
+
 <p class="lead">Given the Borel marginal laws of <i>N</i> nonnegative losses and unrestricted dependence, we derive an exact formula for the largest probability that their sum reaches a threshold <i>d</i> &gt; 0, and construct a coupling that attains it.</p>
 <nav aria-label="Manuscript files"><a href="files/Sharp_Tail_Bounds.pdf">Read the manuscript (PDF)</a><a href="files/Sharp_Tail_Bounds_Source.zip">Source and Lean reproduction bundle (ZIP)</a></nav>
 </header>
