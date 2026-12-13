@@ -4,18 +4,28 @@
 :root{color-scheme:light;--ink:#17272b;--muted:#49616a;--accent:#14634e;--bg:#f5f8f5;--line:#cbd8d3}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:clamp(1.25rem,5vw,4rem)}header{border-bottom:1px solid var(--line);padding-bottom:1.5rem}h1{font:700 clamp(2.5rem,6vw,4rem)/1.02 Georgia,serif;letter-spacing:-.04em;max-width:20ch;margin:.5rem 0 1rem}h2{font:700 1.55rem/1.2 Georgia,serif;margin-top:0}.eyebrow{font-size:.78rem;letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-weight:700}.lead{color:var(--muted);max-width:68ch}section{margin:2rem 0}a{color:var(--accent);text-underline-offset:.18em}nav a{display:inline-block;border:1px solid var(--accent);border-radius:.3rem;padding:.55rem .75rem;margin:.3rem .5rem .15rem 0}.panel{background:white;border:1px solid var(--line);border-left:4px solid var(--accent);padding:1.2rem}.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.7rem;padding:0;list-style:none}.proof li{border:1px solid var(--line);border-radius:.35rem;background:#fff;padding:.8rem}.proof p{font-size:.92rem;margin:.4rem 0}figure{margin:0}svg{width:100%;height:auto;display:block}figcaption{color:var(--muted)}code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted);padding:1rem 0}
 </style><style id="opening-equation-style">
-.paper-opening-equation{box-sizing:border-box;display:block;max-inline-size:48rem;margin:1.05rem 0 1.25rem;padding:.75rem clamp(.75rem,2vw,1.05rem);border:1px solid #d3cdbf;border-inline-start:3px solid #46584a;border-radius:0;background:#f7f5ef;color:#252722;text-align:start}
-.paper-opening-equation .opening-kicker{display:block;font:650 .8rem/1.35 system-ui,sans-serif;letter-spacing:.025em;margin:0 0 .38rem;color:#3d4e40}
-.paper-opening-equation .opening-formula{display:block;font:400 clamp(1.13rem,2.7vw,1.52rem)/1.42 'Cambria Math','STIX Two Math',Georgia,serif;overflow-wrap:anywhere;margin:0}
-.paper-opening-equation .opening-caption{font:400 .93rem/1.5 system-ui,sans-serif;margin:.44rem 0 0;max-inline-size:68ch;color:#45463e}
+.paper-opening-equation{box-sizing:border-box;display:block;max-inline-size:48rem;margin:1.05rem 0 1.25rem;padding:.82rem clamp(.72rem,2vw,1.08rem);border:1px solid #d3cdbf;border-inline-start:3px solid #46584a;border-radius:0;background:#f6f4ed;color:#252722;text-align:start}
+.paper-opening-equation .opening-kicker{display:block;font:650 .88rem/1.35 system-ui,sans-serif;margin:0 0 .68rem;color:#36483b}
+.paper-opening-equation .opening-caption{font:400 .93rem/1.5 system-ui,sans-serif;margin:.62rem 0 0;max-inline-size:68ch;color:#45463e}
+.paper-opening-equation .eq-cell{min-inline-size:0;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;border:1px solid #b7bbae;background:#fdfcf8;padding:.62rem .32rem;text-align:center;color:#242823}
+.paper-opening-equation .eq-name{display:block;color:#3e5142;font:650 clamp(.69rem,2.7vw,.93rem)/1.22 system-ui,sans-serif;margin:0 .24rem .55rem;padding-bottom:.4rem;border-bottom:1px solid #d4d6cc}
+.paper-opening-equation .opening-formula{display:block;font:400 clamp(1.03rem,4.1vw,1.54rem)/1.43 'Cambria Math','STIX Two Math',Georgia,serif;overflow-wrap:anywhere;margin:0}
+.paper-opening-equation .eq-symbol{align-self:center;justify-self:center;margin:0;color:#3e5142;font:400 clamp(1.16rem,5vw,1.8rem)/1 'Cambria Math',Georgia,serif}
+.paper-opening-equation .eq-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(1.25rem,7vw,2.5rem) minmax(0,1fr);align-items:stretch}
+.paper-opening-equation .eq-center{display:grid;gap:.72rem}
+.paper-opening-equation .eq-emphasis{border-color:#748477;background:#e8ede5}
+.paper-opening-equation .eq-conclusion{width:min(100%,34rem);margin-inline:auto}
+.paper-opening-equation .eq-line{display:block}
+.paper-opening-equation .eq-small{font-size:.81em;color:#4f594e}
 .paper-opening-equation sub,.paper-opening-equation sup{line-height:0}
+@media(max-width:365px){.paper-opening-equation .opening-formula{font-size:1rem}.paper-opening-equation .eq-name{font-size:.69rem}}
 </style>
 </head><body><main><header>
 <p class="eyebrow">Mathematical finance · Dependence uncertainty</p>
 <h1>Sharp tail bounds for aggregate losses when any <i>k</i> positive losses suffice</h1>
 <section class="paper-opening-equation" aria-label="The attained worst-case tail probability">
 <strong class="opening-kicker">The attained worst-case tail probability</strong>
-<div class="opening-formula">W(d) = min{1, H + max<sub>π</sub> [P(π) + J<sub>k</sub>(r(π))]}</div>
+<div class="eq-cell eq-emphasis"><div class="opening-formula">W(d) = min{1, H + max<sub>π</sub> [P(π) + J<sub>k</sub>(r(π))]}</div></div>
 <p class="opening-caption">Under the support condition below, H counts individual losses that reach d, P(π) allocates smaller successful groups, and J<sub>k</sub> packs the remaining masses into groups of k distinct names.</p>
 </section>
 
